@@ -13,6 +13,9 @@ key=$(swift scripts/update-signature.swift "$BAT_UPDATE_KEY_FILE" "$BAT_UPDATE_F
 [[ -z "$(git status --porcelain)" ]] || { echo "Commit the release source first" >&2; exit 1; }
 head=$(git rev-parse HEAD)
 [[ "$(gh api "repos/$repo/commits/main" --jq .sha)" == "$head" ]] || { echo "Push this commit to public main first" >&2; exit 1; }
+checked=$(gh run list -R "$repo" --workflow check.yml --branch main --event push --commit "$head" \
+    --limit 1 --json conclusion --jq '.[0].conclusion')
+[[ "$checked" == success ]] || { echo "Wait for Mac build and tests to pass on this commit" >&2; exit 1; }
 if gh api "repos/$repo/git/ref/tags/$tag" >/dev/null 2>&1; then
     [[ "$(gh api "repos/$repo/commits/$tag" --jq .sha)" == "$head" ]] || { echo "Tag points to another commit" >&2; exit 1; }
 fi
