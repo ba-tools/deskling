@@ -14,6 +14,8 @@ Open the Deskling disk image, drag **Deskling** onto **Applications**, eject the
 
 This release is ad-hoc signed. If macOS blocks the first launch, try opening Deskling once, then go to **System Settings → Privacy & Security → Open Anyway** and confirm. For later versions, choose **Check for Updates…** in the Deskling menu. Choose **About Deskling** for the version, website, GitHub repository, privacy information, and full MIT License.
 
+Already using BAT? In BAT 0.1.1 or 0.1.2, choose **Check for Updates…**. Sparkle updates the app in place and keeps your settings. The existing file can still be named `BAT.app`; **About Deskling** shows the installed version. If your older build has no public update feed, quit BAT and install Deskling from the DMG.
+
 ## Features
 
 - a menu-bar-only app (no Dock icon)
