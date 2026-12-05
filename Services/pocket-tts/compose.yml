@@ -1,0 +1,30 @@
+services:
+  pocket-tts:
+    build:
+      context: .
+      args:
+        POCKET_TTS_COMMIT: d108410d23eef7e01db282f9442891162dbc3db6
+    image: bat/pocket-tts:2.1.0-d108410
+    container_name: bat-pocket-tts
+    init: true
+    restart: unless-stopped
+    ports:
+      - "${POCKET_TTS_BIND_ADDRESS:-127.0.0.1}:${POCKET_TTS_PORT:-8124}:8000"
+    environment:
+      FIRST_CHUNK_LENGTH_SECONDS: "${POCKET_TTS_FIRST_CHUNK_SECONDS:-0}"
+      HF_HOME: /home/pocket/.cache/huggingface
+      HF_TOKEN: "${HF_TOKEN:-}"
+      POCKET_TTS_LANGUAGE: "${POCKET_TTS_LANGUAGE:-english}"
+      POCKET_TTS_WARM_VOICE: "${POCKET_TTS_WARM_VOICE:-lola}"
+    volumes:
+      - pocket-tts-cache:/home/pocket/.cache
+    healthcheck:
+      test: ["CMD", "curl", "--fail", "--silent", "http://127.0.0.1:8000/health"]
+      interval: 15s
+      timeout: 5s
+      start_period: 10m
+      retries: 3
+
+volumes:
+  pocket-tts-cache:
+    name: bat-pocket-tts-cache

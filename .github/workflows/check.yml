@@ -1,0 +1,23 @@
+name: Mac build and tests
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Select Xcode 26
+        run: |
+          xcode=$(ls -d /Applications/Xcode_26*.app | sort -V | tail -1)
+          sudo xcode-select -s "$xcode"
+          xcodebuild -version
+      - name: Run unit tests
+        run: |
+          xcodebuild -project BAT.xcodeproj -scheme BAT -destination "platform=macOS,arch=$(uname -m)" \
+            -derivedDataPath "$PWD/build/DerivedData" -disableAutomaticPackageResolution \
+            CODE_SIGN_STYLE=Manual DEVELOPMENT_TEAM= CODE_SIGN_IDENTITY=- ENABLE_HARDENED_RUNTIME=NO test
+      - name: Package universal disk image
+        run: scripts/package-macos.sh

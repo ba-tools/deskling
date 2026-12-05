@@ -1,0 +1,530 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1879C11DC1154DA942BC0A36 /* GatewaySetup.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD64BDAE66A9BFF782BE638F /* GatewaySetup.swift */; };
+		199B17CED43375A51DB27033 /* OpenClawClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = F62DC1CA75886EB4B86006F4 /* OpenClawClient.swift */; };
+		31B8A5CE8A88968911139A19 /* TailnetPeers.swift in Sources */ = {isa = PBXBuildFile; fileRef = 51E0B19D3B11E6BC0477879F /* TailnetPeers.swift */; };
+		39C3A7CFAE8CD4B920898206 /* PetWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8BD3AF5C101A29E4C0B928D5 /* PetWindowController.swift */; };
+		468287114B79EED973E8CEAF /* ConversationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C750B76E9EB0260B4BEDDE5B /* ConversationTests.swift */; };
+		47B2A49A6C891E54669B291A /* PetAnimationTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0EA306DE9143028E3B771B0 /* PetAnimationTests.swift */; };
+		5355360F1A53D791C393F34C /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 376CB2FAF0F8BC199B5AC0D5 /* Assets.xcassets */; };
+		60421CA4D2D843AC77F6E449 /* Conversation.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6737150E506D954BE1989D0 /* Conversation.swift */; };
+		71B46B125D59C29AF8A5F741 /* SpeechOutputService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19ECF1743B2DDD6BCA5CED6C /* SpeechOutputService.swift */; };
+		89C18D87F95E144D2EAE5BBA /* Sparkle in Frameworks */ = {isa = PBXBuildFile; productRef = 9322CBFD54FBD1ED3A87CFA3 /* Sparkle */; };
+		9EDAE85324C4679FBD585BA0 /* PaintedBAT.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0EF9463E5ABEC93C6D922CE2 /* PaintedBAT.swift */; };
+		A57C67BA508C8AB900A19966 /* PetPlacementTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E19E9A0D50E829F8785C04B5 /* PetPlacementTests.swift */; };
+		B5BC23DEB8C7DF4118C0273B /* pet-spritesheet.webp in Resources */ = {isa = PBXBuildFile; fileRef = 3A595C1FC6ECCD184BE51656 /* pet-spritesheet.webp */; };
+		B923920E6946C72F8533CC5C /* PetPlacement.swift in Sources */ = {isa = PBXBuildFile; fileRef = 68BFDA71A3FC44C5556C9A81 /* PetPlacement.swift */; };
+		CD7A943536A374F6E16EF993 /* BATApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2360AAFE25BC0E01DAA8C751 /* BATApp.swift */; };
+		CE979A78215E0B4BFA2FFE48 /* SpeechOutputServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = C49AE077554BF364A3501216 /* SpeechOutputServiceTests.swift */; };
+		CF141D45F06836B568682EAD /* PetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 257E006E44CDC6EAF743BA35 /* PetView.swift */; };
+		D79EE9A000DE7F4BD4C86C81 /* SpeechRecognitionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06D459D33BBF7FEA200B5CD2 /* SpeechRecognitionService.swift */; };
+		DC24C860CF014E6F5558C16B /* GatewayDiscovery.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2959D93A2386D6FFC6C58CFC /* GatewayDiscovery.swift */; };
+		E8C5E5E8C16DA86E28ABB7C3 /* OpenClawClientTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E569DDEEC17629E8176BE43C /* OpenClawClientTests.swift */; };
+		FDE4FF18DE2356BBCC326371 /* GlobalHotKeyManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4BE123A84C62B1A54F8BAABC /* GlobalHotKeyManager.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		19A4CDBD64E24EA628ACBCAB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D9A8B6B36900DB110E44528A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = BF5E3586B0B0011DA1847CD5;
+			remoteInfo = BAT;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		06D459D33BBF7FEA200B5CD2 /* SpeechRecognitionService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechRecognitionService.swift; sourceTree = "<group>"; };
+		0EF9463E5ABEC93C6D922CE2 /* PaintedBAT.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaintedBAT.swift; sourceTree = "<group>"; };
+		19ECF1743B2DDD6BCA5CED6C /* SpeechOutputService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechOutputService.swift; sourceTree = "<group>"; };
+		2360AAFE25BC0E01DAA8C751 /* BATApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BATApp.swift; sourceTree = "<group>"; };
+		257E006E44CDC6EAF743BA35 /* PetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetView.swift; sourceTree = "<group>"; };
+		28ADCBB726E5C3BFF425EF03 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		2959D93A2386D6FFC6C58CFC /* GatewayDiscovery.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GatewayDiscovery.swift; sourceTree = "<group>"; };
+		376CB2FAF0F8BC199B5AC0D5 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		3A595C1FC6ECCD184BE51656 /* pet-spritesheet.webp */ = {isa = PBXFileReference; path = "pet-spritesheet.webp"; sourceTree = "<group>"; };
+		44046EFD741C576BC4C823C4 /* BAT.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = BAT.entitlements; sourceTree = "<group>"; };
+		4BE123A84C62B1A54F8BAABC /* GlobalHotKeyManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlobalHotKeyManager.swift; sourceTree = "<group>"; };
+		51E0B19D3B11E6BC0477879F /* TailnetPeers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TailnetPeers.swift; sourceTree = "<group>"; };
+		5B0F468E42FB29CC346483DA /* BATTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BATTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		68BFDA71A3FC44C5556C9A81 /* PetPlacement.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetPlacement.swift; sourceTree = "<group>"; };
+		7BA34196E5BC6DFEE2B5D148 /* BAT.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BAT.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8BD3AF5C101A29E4C0B928D5 /* PetWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetWindowController.swift; sourceTree = "<group>"; };
+		C0EA306DE9143028E3B771B0 /* PetAnimationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetAnimationTests.swift; sourceTree = "<group>"; };
+		C49AE077554BF364A3501216 /* SpeechOutputServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechOutputServiceTests.swift; sourceTree = "<group>"; };
+		C750B76E9EB0260B4BEDDE5B /* ConversationTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConversationTests.swift; sourceTree = "<group>"; };
+		D6737150E506D954BE1989D0 /* Conversation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Conversation.swift; sourceTree = "<group>"; };
+		DD64BDAE66A9BFF782BE638F /* GatewaySetup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GatewaySetup.swift; sourceTree = "<group>"; };
+		E19E9A0D50E829F8785C04B5 /* PetPlacementTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetPlacementTests.swift; sourceTree = "<group>"; };
+		E569DDEEC17629E8176BE43C /* OpenClawClientTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenClawClientTests.swift; sourceTree = "<group>"; };
+		F62DC1CA75886EB4B86006F4 /* OpenClawClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenClawClient.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		091051EA8910A116A1647FBD /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				89C18D87F95E144D2EAE5BBA /* Sparkle in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		3D2835262D7CDDFF67FD4772 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				7BA34196E5BC6DFEE2B5D148 /* BAT.app */,
+				5B0F468E42FB29CC346483DA /* BATTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		4D9EE1DB4A94064A41536C46 /* BAT */ = {
+			isa = PBXGroup;
+			children = (
+				376CB2FAF0F8BC199B5AC0D5 /* Assets.xcassets */,
+				44046EFD741C576BC4C823C4 /* BAT.entitlements */,
+				2360AAFE25BC0E01DAA8C751 /* BATApp.swift */,
+				D6737150E506D954BE1989D0 /* Conversation.swift */,
+				2959D93A2386D6FFC6C58CFC /* GatewayDiscovery.swift */,
+				DD64BDAE66A9BFF782BE638F /* GatewaySetup.swift */,
+				4BE123A84C62B1A54F8BAABC /* GlobalHotKeyManager.swift */,
+				28ADCBB726E5C3BFF425EF03 /* Info.plist */,
+				F62DC1CA75886EB4B86006F4 /* OpenClawClient.swift */,
+				0EF9463E5ABEC93C6D922CE2 /* PaintedBAT.swift */,
+				68BFDA71A3FC44C5556C9A81 /* PetPlacement.swift */,
+				257E006E44CDC6EAF743BA35 /* PetView.swift */,
+				8BD3AF5C101A29E4C0B928D5 /* PetWindowController.swift */,
+				19ECF1743B2DDD6BCA5CED6C /* SpeechOutputService.swift */,
+				06D459D33BBF7FEA200B5CD2 /* SpeechRecognitionService.swift */,
+				51E0B19D3B11E6BC0477879F /* TailnetPeers.swift */,
+				AD9DBA34CD5904D589F60179 /* Resources */,
+			);
+			path = BAT;
+			sourceTree = "<group>";
+		};
+		68F3589486B315AA5F9AC398 = {
+			isa = PBXGroup;
+			children = (
+				4D9EE1DB4A94064A41536C46 /* BAT */,
+				9957866DBB396F777280C8B6 /* BATTests */,
+				3D2835262D7CDDFF67FD4772 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		9957866DBB396F777280C8B6 /* BATTests */ = {
+			isa = PBXGroup;
+			children = (
+				C750B76E9EB0260B4BEDDE5B /* ConversationTests.swift */,
+				E569DDEEC17629E8176BE43C /* OpenClawClientTests.swift */,
+				C0EA306DE9143028E3B771B0 /* PetAnimationTests.swift */,
+				E19E9A0D50E829F8785C04B5 /* PetPlacementTests.swift */,
+				C49AE077554BF364A3501216 /* SpeechOutputServiceTests.swift */,
+			);
+			path = BATTests;
+			sourceTree = "<group>";
+		};
+		AD9DBA34CD5904D589F60179 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				3A595C1FC6ECCD184BE51656 /* pet-spritesheet.webp */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		135FD9DE10226F1F95A317C8 /* BATTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CF2F70AD9F897195DBC0FEAE /* Build configuration list for PBXNativeTarget "BATTests" */;
+			buildPhases = (
+				45F25D74DD37B9A105C16908 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				6FE286AABD9ED4037A4C28C9 /* PBXTargetDependency */,
+			);
+			name = BATTests;
+			packageProductDependencies = (
+			);
+			productName = BATTests;
+			productReference = 5B0F468E42FB29CC346483DA /* BATTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		BF5E3586B0B0011DA1847CD5 /* BAT */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3732245C090CACA193590390 /* Build configuration list for PBXNativeTarget "BAT" */;
+			buildPhases = (
+				2AFFA901BC73AD296D995DA2 /* Sources */,
+				B3DF1557FBAF9BC007D0BAB0 /* Resources */,
+				091051EA8910A116A1647FBD /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BAT;
+			packageProductDependencies = (
+				9322CBFD54FBD1ED3A87CFA3 /* Sparkle */,
+			);
+			productName = BAT;
+			productReference = 7BA34196E5BC6DFEE2B5D148 /* BAT.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D9A8B6B36900DB110E44528A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					135FD9DE10226F1F95A317C8 = {
+						ProvisioningStyle = Automatic;
+					};
+					BF5E3586B0B0011DA1847CD5 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 240B8FE9830D6C5A0B48910B /* Build configuration list for PBXProject "BAT" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 68F3589486B315AA5F9AC398;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				B77DFDE16067DDCB8B3AE39E /* XCRemoteSwiftPackageReference "Sparkle" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 3D2835262D7CDDFF67FD4772 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				BF5E3586B0B0011DA1847CD5 /* BAT */,
+				135FD9DE10226F1F95A317C8 /* BATTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B3DF1557FBAF9BC007D0BAB0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5355360F1A53D791C393F34C /* Assets.xcassets in Resources */,
+				B5BC23DEB8C7DF4118C0273B /* pet-spritesheet.webp in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2AFFA901BC73AD296D995DA2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CD7A943536A374F6E16EF993 /* BATApp.swift in Sources */,
+				60421CA4D2D843AC77F6E449 /* Conversation.swift in Sources */,
+				DC24C860CF014E6F5558C16B /* GatewayDiscovery.swift in Sources */,
+				1879C11DC1154DA942BC0A36 /* GatewaySetup.swift in Sources */,
+				FDE4FF18DE2356BBCC326371 /* GlobalHotKeyManager.swift in Sources */,
+				199B17CED43375A51DB27033 /* OpenClawClient.swift in Sources */,
+				9EDAE85324C4679FBD585BA0 /* PaintedBAT.swift in Sources */,
+				B923920E6946C72F8533CC5C /* PetPlacement.swift in Sources */,
+				CF141D45F06836B568682EAD /* PetView.swift in Sources */,
+				39C3A7CFAE8CD4B920898206 /* PetWindowController.swift in Sources */,
+				71B46B125D59C29AF8A5F741 /* SpeechOutputService.swift in Sources */,
+				D79EE9A000DE7F4BD4C86C81 /* SpeechRecognitionService.swift in Sources */,
+				31B8A5CE8A88968911139A19 /* TailnetPeers.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		45F25D74DD37B9A105C16908 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				468287114B79EED973E8CEAF /* ConversationTests.swift in Sources */,
+				E8C5E5E8C16DA86E28ABB7C3 /* OpenClawClientTests.swift in Sources */,
+				47B2A49A6C891E54669B291A /* PetAnimationTests.swift in Sources */,
+				A57C67BA508C8AB900A19966 /* PetPlacementTests.swift in Sources */,
+				CE979A78215E0B4BFA2FFE48 /* SpeechOutputServiceTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		6FE286AABD9ED4037A4C28C9 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = BF5E3586B0B0011DA1847CD5 /* BAT */;
+			targetProxy = 19A4CDBD64E24EA628ACBCAB /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1148016B0268D33F97C1F93D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = BAT/BAT.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 3;
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_FILE = BAT/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 0.1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = org.batools.bat;
+				PRODUCT_NAME = BAT;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		554C2DB03D7675BF458CDEA4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.batools.bat.tests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BAT.app/Contents/MacOS/BAT";
+			};
+			name = Release;
+		};
+		7D5A1527209012B0250A99CF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		84D57A0A19EC532B12DF3ABD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		95FBAB5A2771DE12E910F296 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = BAT/BAT.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 3;
+				ENABLE_HARDENED_RUNTIME = YES;
+				INFOPLIST_FILE = BAT/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 0.1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = org.batools.bat;
+				PRODUCT_NAME = BAT;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		FF6AA4E365986BFFFB9523A3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = org.batools.bat.tests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/BAT.app/Contents/MacOS/BAT";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		240B8FE9830D6C5A0B48910B /* Build configuration list for PBXProject "BAT" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				84D57A0A19EC532B12DF3ABD /* Debug */,
+				7D5A1527209012B0250A99CF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		3732245C090CACA193590390 /* Build configuration list for PBXNativeTarget "BAT" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				95FBAB5A2771DE12E910F296 /* Debug */,
+				1148016B0268D33F97C1F93D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		CF2F70AD9F897195DBC0FEAE /* Build configuration list for PBXNativeTarget "BATTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FF6AA4E365986BFFFB9523A3 /* Debug */,
+				554C2DB03D7675BF458CDEA4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		B77DFDE16067DDCB8B3AE39E /* XCRemoteSwiftPackageReference "Sparkle" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/sparkle-project/Sparkle";
+			requirement = {
+				kind = exactVersion;
+				version = 2.10.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		9322CBFD54FBD1ED3A87CFA3 /* Sparkle */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B77DFDE16067DDCB8B3AE39E /* XCRemoteSwiftPackageReference "Sparkle" */;
+			productName = Sparkle;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = D9A8B6B36900DB110E44528A /* Project object */;
+}
