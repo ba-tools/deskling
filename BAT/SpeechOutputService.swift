@@ -188,7 +188,7 @@ final class SpeechOutputService: NSObject, AVSpeechSynthesizerDelegate {
     private let audioEngine = AVAudioEngine()
     private let playerNode = AVAudioPlayerNode()
     private let pocketAudioFormat = AVAudioFormat(
-        commonFormat: .pcmFormatInt16,
+        commonFormat: .pcmFormatFloat32,
         sampleRate: 24_000,
         channels: 1,
         interleaved: false
@@ -210,8 +210,6 @@ final class SpeechOutputService: NSObject, AVSpeechSynthesizerDelegate {
     override init() {
         super.init()
         synthesizer.delegate = self
-        audioEngine.attach(playerNode)
-        audioEngine.connect(playerNode, to: audioEngine.mainMixerNode, format: pocketAudioFormat)
     }
 
     func speak(_ text: String, usePocketVoice: Bool, onCompletion: @escaping () -> Void) {
@@ -307,17 +305,27 @@ final class SpeechOutputService: NSObject, AVSpeechSynthesizerDelegate {
                 pcmFormat: pocketAudioFormat,
                 frameCapacity: frameCount
               ),
-              let samples = buffer.int16ChannelData?.pointee else {
+              let samples = buffer.floatChannelData?.pointee else {
             throw PocketTTSWaveParser.ParserError.invalidHeader
         }
 
         buffer.frameLength = frameCount
         pcm.withUnsafeBytes { bytes in
-            guard let source = bytes.baseAddress else { return }
-            samples.update(from: source.assumingMemoryBound(to: Int16.self), count: Int(frameCount))
+            for index in 0..<Int(frameCount) {
+                let sample = bytes.loadUnaligned(fromByteOffset: index * 2, as: Int16.self)
+                samples[index] = Float(Int16(littleEndian: sample)) / 32768
+            }
         }
 
         if !audioEngine.isRunning {
+            let output = audioEngine.outputNode.outputFormat(forBus: 0)
+            guard output.sampleRate > 0, output.channelCount > 0 else {
+                throw CocoaError(.featureUnsupported)
+            }
+            if playerNode.engine == nil {
+                audioEngine.attach(playerNode)
+                audioEngine.connect(playerNode, to: audioEngine.mainMixerNode, format: pocketAudioFormat)
+            }
             audioEngine.prepare()
             try audioEngine.start()
         }
@@ -386,8 +394,10 @@ final class SpeechOutputService: NSObject, AVSpeechSynthesizerDelegate {
         pocketSession = nil
         pocketSessionDelegate = nil
 
-        playerNode.stop()
-        playerNode.reset()
+        if playerNode.engine != nil {
+            playerNode.stop()
+            playerNode.reset()
+        }
         if audioEngine.isRunning {
             audioEngine.stop()
         }

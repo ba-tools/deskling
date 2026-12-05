@@ -2,7 +2,7 @@
 
 ## 0.1.2 · 2026-12-05
 
-Use explicit SwiftUI binding setters for the artwork menu and gateway address so the public source also builds with Xcode 26.3.
+BAT starts on Macs without an audio output device. The optional Pocket TTS voice now connects to the audio mixer only when playback starts. The public source also builds with Xcode 26.3.
 
 ## 0.1.1 · 2026-12-05
 
