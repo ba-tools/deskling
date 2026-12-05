@@ -2,7 +2,7 @@
 
 ## 0.1.2 · 2026-12-05
 
-Use an explicit SwiftUI binding setter for the artwork menu so the public source also builds with Xcode 26.3.
+Use explicit SwiftUI binding setters for the artwork menu and gateway address so the public source also builds with Xcode 26.3.
 
 ## 0.1.1 · 2026-12-05
 

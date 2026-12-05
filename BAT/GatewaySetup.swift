@@ -174,7 +174,7 @@ struct GatewaySetupView: View {
                             .buttonStyle(.link).font(.caption)
                             .disabled(searching || gateway.isChecking)
                     }
-                    TextField("Gateway address", text: Binding(get: { address }, set: chooseAddress),
+                    TextField("Gateway address", text: Binding(get: { address }, set: { chooseAddress($0) }),
                               prompt: Text("localhost:18789 or https://…"))
                         .textFieldStyle(.roundedBorder)
                         .accessibilityLabel("Gateway address")
