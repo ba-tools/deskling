@@ -380,31 +380,7 @@ struct ChatBubbleView: View {
     @FocusState private var inputFocused: Bool
 
     var body: some View {
-        Group {
-            if controller.presentedBubble == .welcome {
-                WelcomeBubbleContent(controller: controller)
-            } else if controller.showsGatewayForm {
-                GatewaySetupView(controller: controller)
-            } else {
-                chatContent
-            }
-        }
-        .frame(maxWidth: .infinity, maxHeight: .infinity)
-        .foregroundStyle(.primary)
-        .background {
-            RoundedRectangle(cornerRadius: 20)
-                .fill(.ultraThickMaterial)
-                .overlay {
-                    RoundedRectangle(cornerRadius: 20)
-                        .fill(surfaceTint)
-                }
-        }
-        .overlay {
-            RoundedRectangle(cornerRadius: 20)
-                .stroke(borderColor, lineWidth: 1)
-        }
-        .shadow(color: .black.opacity(0.22), radius: 10, y: 4)
-        .padding(10)
+        bubbleSurface
         .onChange(of: controller.gateway.client?.endpoint) {
             draft = ""
         }
@@ -425,6 +401,37 @@ struct ChatBubbleView: View {
             inputFocused = mode == .text && controller.isChatPresented
         }
         .preferredColorScheme(controller.theme.colorScheme)
+    }
+
+    @ViewBuilder
+    private var presentedContent: some View {
+        if controller.presentedBubble == .welcome {
+            WelcomeBubbleContent(controller: controller)
+        } else if controller.showsGatewayForm {
+            GatewaySetupView(controller: controller)
+        } else {
+            chatContent
+        }
+    }
+
+    private var bubbleSurface: some View {
+        presentedContent
+            .frame(maxWidth: .infinity, maxHeight: .infinity)
+            .foregroundStyle(.primary)
+            .background {
+                RoundedRectangle(cornerRadius: 20)
+                    .fill(.ultraThickMaterial)
+                    .overlay {
+                        RoundedRectangle(cornerRadius: 20)
+                            .fill(surfaceTint)
+                    }
+            }
+            .overlay {
+                RoundedRectangle(cornerRadius: 20)
+                    .stroke(borderColor, lineWidth: 1)
+            }
+            .shadow(color: .black.opacity(0.22), radius: 10, y: 4)
+            .padding(10)
     }
 
     private var surfaceTint: Color {
