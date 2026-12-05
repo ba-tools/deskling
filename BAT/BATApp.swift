@@ -85,7 +85,7 @@ struct PetMenuContent: View {
             }
         }
 
-        Picker("Pet artwork", selection: Binding(get: { controller.artwork }, set: controller.setArtwork)) {
+        Picker("Pet artwork", selection: Binding(get: { controller.artwork }, set: { controller.setArtwork($0) })) {
             ForEach(PetArtwork.allCases, id: \.self) { artwork in
                 Text(artwork.rawValue).tag(artwork)
             }

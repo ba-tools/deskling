@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.2 · 2026-12-05
+
+Use an explicit SwiftUI binding setter for the artwork menu so the public source also builds with Xcode 26.3.
+
 ## 0.1.1 · 2026-12-05
 
 First public release for macOS 14 and later, with a universal drag-to-Applications download and signed in-app updates.
