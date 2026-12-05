@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.0 · 2026-12-05
+
+BAT the app is now **Deskling by BA Tools**. BAT is still your pet. Choose **About Deskling** in the menu for the version, project links, privacy information and the full MIT License, available offline. Existing BAT installations can use **Check for Updates…**.
+
 ## 0.1.2 · 2026-12-05
 
 BAT starts on Macs without an audio output device. The optional Pocket TTS voice now connects to the audio mixer only when playback starts. The public source also builds with Xcode 26.3.

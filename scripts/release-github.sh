@@ -1,7 +1,7 @@
 #!/bin/bash
 set -euo pipefail
 cd "$(dirname "$0")/.."
-repo=ba-tools/bat
+repo=ba-tools/deskling
 version=$(awk '/MARKETING_VERSION:/ {print $2}' project.yml)
 build=$(awk '/CURRENT_PROJECT_VERSION:/ {print $2}' project.yml)
 tag="v$version"
@@ -30,8 +30,8 @@ export BAT_VERSION="$version" BAT_BUILD="$build" BAT_BUNDLE_ID=org.batools.bat
 scripts/package-macos.sh
 dir="$BAT_OUTPUT_DIR/$version-$build"
 if ! gh release view "$tag" -R "$repo" >/dev/null 2>&1; then
-    gh release create "$tag" -R "$repo" --draft --target "$head" --title "BAT $version" --notes-file CHANGELOG.md
+    gh release create "$tag" -R "$repo" --draft --target "$head" --title "Deskling $version" --notes-file CHANGELOG.md
 fi
 gh release edit "$tag" -R "$repo" --target "$head"
-gh release upload "$tag" -R "$repo" --clobber "$dir/BAT.dmg" "$dir/BAT-$version-$build.dmg" "$dir/appcast.xml"
+gh release upload "$tag" -R "$repo" --clobber "$dir/BAT.dmg" "$dir/Deskling.dmg" "$dir/Deskling-$version-$build.dmg" "$dir/appcast.xml"
 gh release edit "$tag" -R "$repo" --draft=false --latest

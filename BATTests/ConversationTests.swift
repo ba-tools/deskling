@@ -1,6 +1,6 @@
 import SwiftUI
 import Testing
-@testable import BAT
+@testable import Deskling
 
 struct ConversationTests {
     @MainActor

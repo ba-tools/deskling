@@ -1,6 +1,6 @@
 import Foundation
 import Testing
-@testable import BAT
+@testable import Deskling
 
 struct PetAnimationTests {
     @Test

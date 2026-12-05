@@ -1,14 +1,18 @@
-# BAT
+# Deskling
 
-BAT is a free desktop pet for macOS 14 or later. It plays offline and can connect to your OpenClaw assistant for text and voice chat.
+by [BA Tools](https://batools.org/)
 
-[Download BAT for Mac](https://github.com/ba-tools/bat/releases/latest/download/BAT.dmg) · [Release notes](https://github.com/ba-tools/bat/releases/latest) · [Report an issue](https://github.com/ba-tools/bat/issues)
+Meet BAT, a little pet that lives on your Mac.
+
+Deskling is free for macOS 14 or later. BAT plays offline and can connect to your OpenClaw assistant for text and voice chat.
+
+[Download Deskling for Mac](https://github.com/ba-tools/deskling/releases/latest/download/Deskling.dmg) · [Release notes](https://github.com/ba-tools/deskling/releases/latest) · [Report an issue](https://github.com/ba-tools/deskling/issues)
 
 ## Install on a Mac
 
-Open the BAT disk image, drag **BAT** onto **Applications**, eject the disk image, then open **BAT** from Applications. The pet and its welcome bubble appear on your desktop. Use the bat in the menu bar to show it again after hiding it.
+Open the Deskling disk image, drag **Deskling** onto **Applications**, eject the disk image, then open **Deskling** from Applications. The pet and its welcome bubble appear on your desktop. Use the bat in the menu bar to show it again after hiding it.
 
-This release is ad-hoc signed. If macOS blocks the first launch, try opening BAT once, then go to **System Settings → Privacy & Security → Open Anyway** and confirm. For later versions, choose **Check for Updates…** in the BAT menu.
+This release is ad-hoc signed. If macOS blocks the first launch, try opening Deskling once, then go to **System Settings → Privacy & Security → Open Anyway** and confirm. For later versions, choose **Check for Updates…** in the Deskling menu. Choose **About Deskling** for the version, website, GitHub repository, privacy information, and full MIT License.
 
 ## Features
 
@@ -34,13 +38,13 @@ show/hide cycles and returns to the default bottom-right position after relaunch
 
 ## Meet BAT
 
-Open BAT and the pet waves hello. Choose **Make me jump**, drag BAT to a
+Open Deskling and the pet waves hello. Choose **Make me jump**, drag BAT to a
 comfortable spot, or use the bat in the menu bar to hide and show it. These
 actions work offline without an account, microphone permission, or Docker.
 
 The welcome bubble appears automatically once. Click BAT to reopen the last
 bubble you chose, or choose **Meet BAT** from the menu to return to the pet
-controls. Choose **Open chat** to connect your own OpenClaw gateway. BAT looks for a gateway on this Mac and then on the local network. Check the suggested address or enter your own, choose **Connect**, and approve BAT if the gateway asks. Once connected, **Say hello** sends a first message. You can return to the pet with **Play offline**.
+controls. Choose **Open chat** to connect your own OpenClaw gateway. BAT looks for a gateway on this Mac and then on the local network. Check the suggested address or enter your own, choose **Connect**, and approve the device if the gateway asks. Once connected, **Say hello** sends a first message. You can return to the pet with **Play offline**.
 
 ## Voice chat
 
@@ -93,13 +97,13 @@ Start Pocket TTS with `docker compose up --build --detach` from
 
 ## Open and run
 
-Open `BAT.xcodeproj` in Xcode, allow Swift Package Manager to fetch the pinned Sparkle dependency, select your signing team for development, and run the **BAT** scheme. To build a drag-to-Applications disk image locally with Xcode and no signing account, run `scripts/package-macos.sh`. See the [macOS release instructions](docs/RELEASING.md) for update signing and distribution.
+Open `Deskling.xcodeproj` in Xcode, allow Swift Package Manager to fetch the pinned Sparkle dependency, select your signing team for development, and run the **Deskling** scheme. To build a drag-to-Applications disk image locally with Xcode and no signing account, run `scripts/package-macos.sh`. See the [macOS release instructions](docs/RELEASING.md) for update signing and distribution.
 
 From Terminal:
 
 ```sh
-xcodebuild -project BAT.xcodeproj -scheme BAT -configuration Debug build
-open ~/Library/Developer/Xcode/DerivedData/BAT-*/Build/Products/Debug/BAT.app
+xcodebuild -project Deskling.xcodeproj -scheme Deskling -configuration Debug build
+open ~/Library/Developer/Xcode/DerivedData/Deskling-*/Build/Products/Debug/Deskling.app
 ```
 
 ## Pet artwork
@@ -135,4 +139,4 @@ remain covered by its MIT license. See `THIRD_PARTY_NOTICES.md`.
 
 ## Contributing
 
-Bug reports, feature requests and pull requests are welcome. Build instructions are above. Run the BAT scheme’s tests in Xcode before submitting a change. BAT is available under the [MIT license](LICENSE).
+Bug reports, feature requests and pull requests are welcome. Build instructions are above. Run the Deskling scheme’s tests in Xcode before submitting a change. Deskling is available under the [MIT license](LICENSE).

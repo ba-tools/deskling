@@ -53,7 +53,7 @@ struct BATApp: App {
         } label: {
             Image("MenuBarIcon")
                 .renderingMode(.template)
-                .accessibilityLabel("BAT")
+                .accessibilityLabel("Deskling")
         }
         .menuBarExtraStyle(.menu)
     }
@@ -133,11 +133,13 @@ struct PetMenuContent: View {
 
         Divider()
 
+        Button("About Deskling") { DesklingAbout.show() }
+
         if AppUpdates.isConfigured {
             Button("Check for Updates…") { AppUpdates.controller.checkForUpdates(nil) }
         }
 
-        Button("Quit") {
+        Button("Quit Deskling") {
             NSApplication.shared.terminate(nil)
         }
         .keyboardShortcut("q")

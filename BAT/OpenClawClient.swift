@@ -45,9 +45,9 @@ enum OpenClawClientError: LocalizedError, Sendable {
         case .credentialRequired(let kind):
             "Enter the gateway \(kind.rawValue) supplied by its owner, then connect again."
         case .approvalUnconfirmed:
-            "OpenClaw closed the connection before confirming access. Check Devices in your gateway for a pending BAT request, then choose Check again."
+            "OpenClaw closed the connection before confirming access. Check Devices in your gateway for a pending Deskling request, then choose Check again."
         case .pairingRequired:
-            "Approve BAT in your OpenClaw gateway, then check again."
+            "Approve Deskling in your OpenClaw gateway, then check again."
         case .connectionClosed:
             "BAT lost its connection to OpenClaw."
         case .responseTimedOut:
@@ -480,7 +480,7 @@ final class OpenClawClient {
                 "maxProtocol": .integer(4),
                 "client": .object([
                     "id": .string(Self.clientID),
-                    "displayName": .string("BAT"),
+                    "displayName": .string("Deskling"),
                     "version": .string(Self.clientVersion),
                     "platform": .string(Self.platform),
                     "deviceFamily": .string(Self.deviceFamily),
@@ -493,7 +493,7 @@ final class OpenClawClient {
                 "permissions": .object([:]),
                 "auth": .object(auth),
                 "locale": .string(Locale.current.identifier),
-                "userAgent": .string("BAT/\(Self.clientVersion)"),
+                "userAgent": .string("Deskling/\(Self.clientVersion)"),
                 "device": .object([
                     "id": .string(identity.deviceID),
                     "publicKey": .string(identity.publicKey),

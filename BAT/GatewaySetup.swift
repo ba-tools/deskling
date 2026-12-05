@@ -108,7 +108,7 @@ final class GatewayConnection {
                 candidate = nil
                 attempt.stop()
                 if case OpenClawClientError.pairingRequired(let id) = error {
-                    feedback = "In your gateway dashboard, open Devices and approve BAT. Then choose Check again."
+                    feedback = "In your gateway dashboard, open Devices and approve Deskling. Then choose Check again."
                     if let id, UUID(uuidString: id) != nil {
                         approvalCommand = "openclaw devices approve " + id
                     } else {

@@ -1,4 +1,4 @@
-# Package BAT for macOS
+# Package Deskling for macOS
 
 On a Mac with Xcode 26 and its command-line tools, run the following from the checkout. Xcode downloads the pinned Sparkle framework on the first build.
 
@@ -6,7 +6,7 @@ On a Mac with Xcode 26 and its command-line tools, run the following from the ch
 scripts/package-macos.sh
 ```
 
-The script builds a universal Release app for Apple silicon and Intel on macOS 14 or later, checks its code signature and architecture slices, and produces a compressed disk image under `build/releases/<version>-<build>/`. The image contains BAT.app and an Applications shortcut. The default package uses ad-hoc signing and works offline. It has no update channel.
+The script builds a universal Release app for Apple silicon and Intel on macOS 14 or later, checks its code signature and architecture slices, and produces a compressed disk image under `build/releases/<version>-<build>/`. The image contains Deskling.app and an Applications shortcut. The default package uses ad-hoc signing and works offline. It has no update channel.
 
 ## Make an updatable build
 
@@ -19,7 +19,7 @@ export BAT_DOWNLOAD_PREFIX="https://your-release-host.example/bat/v0.1.0/"
 scripts/package-macos.sh
 ```
 
-Use the same feed URL across releases. The download prefix names the directory that will serve the versioned DMG. The script signs the DMG, generates `appcast.xml`, then checks the signature with the key embedded in BAT and verifies the build, filename, URL and size. The app contacts the feed when the user chooses **Check for Updates…**. Sparkle verifies the downloaded archive before extraction.
+Use the same feed URL across releases. The download prefix names the directory that will serve the versioned DMG. The script signs the DMG, generates `appcast.xml`, then checks the signature with the key embedded in Deskling and verifies the build, filename, URL and size. The app contacts the feed when the user chooses **Check for Updates…**. Sparkle verifies the downloaded archive before extraction.
 
 Set the version and increasing build number in `project.yml` and regenerate the checked-in Xcode project with `xcodegen generate`. Override either for a candidate with `BAT_VERSION` and `BAT_BUILD`. Choose another output directory with `BAT_OUTPUT_DIR` to keep builds with matching versions separate.
 
@@ -29,7 +29,7 @@ Set `BAT_SIGN_IDENTITY` to a **Developer ID Application** identity to sign with 
 
 ## Check a release
 
-1. Mount the DMG, drag BAT into Applications, eject the image, then launch the installed copy. Check the welcome bubble, offline play and the BAT menu on a fresh Mac.
+1. Mount the DMG, drag Deskling into Applications, eject the image, then launch the installed copy. Check the welcome bubble, offline play and the Deskling menu on a fresh Mac.
 2. To exercise the updater privately, use a separate `BAT_BUNDLE_ID`, test key and HTTP feed on loopback. Build two versions with increasing build numbers. Install the older app in a writable Applications folder. Serve the newer DMG and its appcast at the configured URLs. Choose **Check for Updates…**, install, then confirm the relaunched app’s bundle version. Give each test version its own archive name.
 3. For publication, upload the versioned DMG first. Verify its download, then publish the matching appcast at the stable URL. Test an upgrade from the previous public version using those URLs.
 
@@ -37,6 +37,8 @@ Set `BAT_SIGN_IDENTITY` to a **Developer ID Application** identity to sign with 
 
 ## Publish on GitHub
 
-The official repository is [ba-tools/bat](https://github.com/ba-tools/bat). Keep the signing seed on the release machine. After committing and pushing the release version, set `BAT_UPDATE_KEY_FILE` and run `scripts/release-github.sh`. The script packages the tagged source, stages the DMGs and appcast in a draft, and publishes the release once all assets are present. It requires an authenticated GitHub CLI with release access. An interrupted draft can be retried with the same command.
+The official repository is [ba-tools/deskling](https://github.com/ba-tools/deskling). Keep the signing seed on the release machine. After committing and pushing the release version, set `BAT_UPDATE_KEY_FILE` and run `scripts/release-github.sh`. The script packages the tagged source, stages the DMGs and appcast in a draft, and publishes the release once all assets are present. It requires an authenticated GitHub CLI with release access. An interrupted draft can be retried with the same command.
 
-The website uses the [permanent download](https://github.com/ba-tools/bat/releases/latest/download/BAT.dmg). Installed copies use the [latest appcast](https://github.com/ba-tools/bat/releases/latest/download/appcast.xml). The feed for each release references its immutable versioned DMG.
+The website uses the [permanent download](https://github.com/ba-tools/deskling/releases/latest/download/Deskling.dmg). Installed copies use the [latest appcast](https://github.com/ba-tools/deskling/releases/latest/download/appcast.xml). The feed for each release references its immutable versioned DMG.
+
+Publish the identical `BAT.dmg` asset with every release for existing download links. Keep the original bundle identifier, preference keys, Keychain services and Sparkle signing key so existing BAT installations can update.

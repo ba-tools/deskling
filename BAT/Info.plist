@@ -12,6 +12,8 @@
 	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
 	<key>CFBundleInfoDictionaryVersion</key>
 	<string>6.0</string>
+	<key>CFBundleDisplayName</key>
+	<string>Deskling</string>
 	<key>CFBundleName</key>
 	<string>$(PRODUCT_NAME)</string>
 	<key>CFBundlePackageType</key>
@@ -44,10 +46,10 @@
 		<string>_openclaw-gw._tcp</string>
 	</array>
 	<key>NSLocalNetworkUsageDescription</key>
-	<string>BAT looks for your OpenClaw gateway when you open chat setup.</string>
+	<string>Deskling looks for your OpenClaw gateway when you open chat setup.</string>
 	<key>NSMicrophoneUsageDescription</key>
-	<string>BAT uses the microphone only while you are talking to your desktop pet.</string>
+	<string>Deskling uses the microphone only while you are talking to your desktop pet.</string>
 	<key>NSSpeechRecognitionUsageDescription</key>
-	<string>BAT converts your speech to text so your desktop pet can understand you.</string>
+	<string>Deskling converts your speech to text so your desktop pet can understand you.</string>
 </dict>
 </plist>

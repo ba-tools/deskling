@@ -1,6 +1,6 @@
 import CoreGraphics
 import Testing
-@testable import BAT
+@testable import Deskling
 
 struct PetPlacementTests {
     @Test

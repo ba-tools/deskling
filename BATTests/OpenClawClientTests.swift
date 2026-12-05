@@ -1,6 +1,6 @@
 import Foundation
 import Testing
-@testable import BAT
+@testable import Deskling
 
 struct OpenClawClientTests {
     @MainActor @Test
