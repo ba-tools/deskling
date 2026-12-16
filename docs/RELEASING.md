@@ -41,4 +41,4 @@ The official repository is [ba-tools/deskling](https://github.com/ba-tools/deskl
 
 The website uses the [permanent download](https://github.com/ba-tools/deskling/releases/latest/download/Deskling.dmg). Installed copies use the [latest appcast](https://github.com/ba-tools/deskling/releases/latest/download/appcast.xml). The feed for each release references its immutable versioned DMG.
 
-Publish the identical `BAT.dmg` asset with every release for existing download links. Keep the original bundle identifier, preference keys, Keychain services and Sparkle signing key so existing BAT installations can update.
+Publish the identical `BAT.dmg` asset with every release for existing download links. Keep the original bundle identifier, preference keys, Keychain services and Sparkle signing key so installed copies can update and people who move from BAT keep their settings. BAT 0.1.1 and 0.1.2 look for updates at this repository's former address, which no longer exists, so they need one install by hand. Never rename or recreate the repository without checking this address in every released version.

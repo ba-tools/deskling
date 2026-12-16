@@ -4,6 +4,8 @@ by [BA Tools](https://batools.org/)
 
 Meet BAT, a little pet that lives on your Mac.
 
+<img src="Artwork/Pet/BAT-app-animation-demo.gif" alt="BAT, a small dark bat with purple ears, moving on the desktop" width="240">
+
 Deskling is free for macOS 14 or later. BAT plays offline and can connect to your OpenClaw assistant for text and voice chat.
 
 [Download Deskling for Mac](https://github.com/ba-tools/deskling/releases/latest/download/Deskling.dmg) · [Release notes](https://github.com/ba-tools/deskling/releases/latest) · [Report an issue](https://github.com/ba-tools/deskling/issues)
@@ -14,7 +16,7 @@ Open the Deskling disk image, drag **Deskling** onto **Applications**, eject the
 
 This release is ad-hoc signed. If macOS blocks the first launch, try opening Deskling once, then go to **System Settings → Privacy & Security → Open Anyway** and confirm. For later versions, choose **Check for Updates…** in the Deskling menu. Choose **About Deskling** for the version, website, GitHub repository, privacy information, and full MIT License.
 
-Already using BAT? In BAT 0.1.1 or 0.1.2, choose **Check for Updates…**. Sparkle updates the app in place and keeps your settings. The existing file can still be named `BAT.app`; **About Deskling** shows the installed version. If your older build has no public update feed, quit BAT and install Deskling from the DMG.
+Already using BAT? BAT 0.1.1 and 0.1.2 can't update themselves to Deskling, because they look for updates at an address that no longer exists. Quit BAT, move `BAT.app` to the Trash, and install Deskling from the disk image once. Your settings stay, and later updates arrive through **Check for Updates…**.
 
 ## Features
 
@@ -57,11 +59,8 @@ the transcript to your configured OpenClaw gateway, and reads the
 streamed response aloud. Use the same Talk control or shortcut again to cancel.
 OpenClaw receives the recognized text. Apple speech recognition may use Apple’s service when on-device recognition is unavailable.
 
-Phase 3 (always-listening wake-word detection) is intentionally **not planned**.
-BAT only accesses the microphone after an explicit click, menu action, or keyboard
-shortcut—even when Voice mode is selected. Future phases can add follow-up
-conversations, interruption support, and custom integrations without requiring
-an always-on microphone.
+BAT never listens for a wake word, and none is planned. It uses the microphone only
+after a click, a menu action or a keyboard shortcut, even when Voice mode is selected.
 
 OpenClaw pairing, gateway settings, and current
 limitations are documented in [`docs/OPENCLAW.md`](docs/OPENCLAW.md).
@@ -141,4 +140,8 @@ remain covered by its MIT license. See `THIRD_PARTY_NOTICES.md`.
 
 ## Contributing
 
-Bug reports, feature requests and pull requests are welcome. Build instructions are above. Run the Deskling scheme’s tests in Xcode before submitting a change. Deskling is available under the [MIT license](LICENSE).
+Bug reports, feature requests and pull requests are welcome: see [CONTRIBUTING.md](CONTRIBUTING.md). Please report security problems privately, as [SECURITY.md](SECURITY.md) describes.
+
+## Licence
+
+MIT. See [LICENSE](LICENSE).
