@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.1 · 2026-12-24
+
+BAT remembers where you dragged it, even after you quit Deskling. If you unplug a display, BAT stays on screen.
+
 ## 0.2.0 · 2026-12-05
 
 BAT the app is now **Deskling by BA Tools**. BAT is still your pet. Choose **About Deskling** in the menu for the version, project links, privacy information and the full MIT License, available offline. BAT 0.1.1 and 0.1.2 can't update themselves to this version: quit BAT and install Deskling from the disk image once. Your settings stay.

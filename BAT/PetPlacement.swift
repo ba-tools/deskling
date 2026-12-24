@@ -1,4 +1,31 @@
 import CoreGraphics
+import Foundation
+
+struct PetPositionStore {
+    let defaults: UserDefaults
+    private let key = "BAT.petOrigin"
+
+    func save(_ origin: CGPoint) {
+        defaults.set([Double(origin.x), Double(origin.y)], forKey: key)
+    }
+
+    func restoredOrigin(in frames: [CGRect], windowSize: CGSize) -> CGPoint? {
+        guard let primary = frames.first else { return nil }
+        let fallback = PetPlacement.bottomTrailingOrigin(in: primary, windowSize: windowSize)
+        guard let values = defaults.array(forKey: key) as? [Double],
+              values.count == 2, values.allSatisfy({ $0.isFinite }) else {
+            return PetPlacement.clampedOrigin(fallback, windowSize: windowSize, in: primary)
+        }
+        let origin = CGPoint(x: values[0], y: values[1])
+        let panel = CGRect(origin: origin, size: windowSize)
+        func overlap(_ frame: CGRect) -> CGFloat {
+            let rect = frame.intersection(panel)
+            return rect.isEmpty ? 0 : rect.width * rect.height
+        }
+        let best = frames.max { overlap($0) < overlap($1) } ?? primary
+        return PetPlacement.clampedOrigin(origin, windowSize: windowSize, in: best)
+    }
+}
 
 enum PetPlacement {
     static let defaultMargin: CGFloat = 24

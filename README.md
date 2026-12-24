@@ -37,8 +37,8 @@ Already using BAT? BAT 0.1.1 and 0.1.2 can't update themselves to Deskling, beca
 - global keyboard shortcuts for pet visibility and push-to-talk
 - drag-to-move placement with direction-aware running animation
 
-Drag BAT anywhere within a display's usable area. BAT keeps that position through
-show/hide cycles and returns to the default bottom-right position after relaunch.
+Drag BAT anywhere within a display's usable area. BAT remembers that position
+across restarts and stays visible if you disconnect a display.
 
 ## Meet BAT
 

@@ -435,7 +435,7 @@ final class PetWindowController {
 
         self.hostingView = hostingView
         self.panel = panel
-        positionAtBottomTrailing()
+        restorePetPosition()
     }
 
     private func createChatPanelIfNeeded() {
@@ -530,6 +530,9 @@ final class PetWindowController {
     private func endPetDrag() {
         guard dragStartMouseLocation != nil else { return }
 
+        if let panel {
+            PetPositionStore(defaults: defaults).save(panel.frame.origin)
+        }
         dragStartMouseLocation = nil
         dragStartPanelOrigin = nil
         lastDragMouseLocation = nil
@@ -920,13 +923,10 @@ final class PetWindowController {
         }
     }
 
-    private func positionAtBottomTrailing() {
-        guard let panel, let primaryScreen = NSScreen.screens.first else { return }
-
-        let origin = PetPlacement.bottomTrailingOrigin(
-            in: primaryScreen.visibleFrame,
-            windowSize: panel.frame.size
-        )
+    private func restorePetPosition() {
+        guard let panel, let origin = PetPositionStore(defaults: defaults).restoredOrigin(
+            in: NSScreen.screens.map(\.visibleFrame), windowSize: panel.frame.size
+        ) else { return }
         panel.setFrameOrigin(origin)
     }
 
