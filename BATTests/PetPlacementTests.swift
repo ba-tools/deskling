@@ -1,8 +1,28 @@
 import CoreGraphics
+import Foundation
 import Testing
 @testable import Deskling
 
 struct PetPlacementTests {
+    @Test
+    func remembersPlacementAndHandlesDisconnectedDisplays() throws {
+        let suite = UUID().uuidString
+        let defaults = try #require(UserDefaults(suiteName: suite))
+        defer { defaults.removePersistentDomain(forName: suite) }
+        let primary = CGRect(x: 0, y: 40, width: 1200, height: 800)
+        let left = CGRect(x: -1200, y: 0, width: 1200, height: 900)
+        let size = CGSize(width: 300, height: 270)
+        let store = PetPositionStore(defaults: defaults)
+        #expect(store.restoredOrigin(in: [primary], windowSize: size) == CGPoint(x: 876, y: 64))
+        let saved = CGPoint(x: -750.5, y: 600)
+        store.save(saved)
+        let reopened = PetPositionStore(defaults: try #require(UserDefaults(suiteName: suite)))
+        #expect(reopened.restoredOrigin(in: [primary, left], windowSize: size) == saved)
+        #expect(reopened.restoredOrigin(in: [primary], windowSize: size) == CGPoint(x: 0, y: 570))
+        #expect(reopened.restoredOrigin(in: [], windowSize: size) == nil)
+        #expect(reopened.restoredOrigin(in: [primary, left], windowSize: size) == saved)
+    }
+
     @Test
     func positionsWindowAtBottomTrailingWithDefaultMargin() {
         let visibleFrame = CGRect(x: 0, y: 40, width: 1_920, height: 1_040)
